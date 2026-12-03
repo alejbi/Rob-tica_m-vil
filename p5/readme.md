@@ -14,7 +14,7 @@ Con el mapa vacío vemos la posición relativa del coche, con ruido incluido con
 Después miramos los rayos del láser y recorremos los 360 que rodean al coche y vamos evaluando uno a uno mediante un bucle for para que vaya desde el laser 0 al 359.
 
 
-En mi caso el robot es capaz de conocer la región que lo rodea a en un radio de 2 metros (poco más que el tamaño del robot), si el láser detecta un valor (que no sea infinito) y si es menor que 2 lo guarda como obstáculo; si no, es vía libre 
+En mi caso el robot es capaz de conocer la región que lo rodea a en un radio de 2 metros (poco más que el tamaño del robot), si el láser detecta un valor (que no sea infinito) y si es menor que 2 lo guarda como obstáculo; si no, es vía libre.
 
 
 
@@ -38,8 +38,42 @@ Una vez que tenemos ya la forma de descubrir el mapa, ahora toca ver el movimien
 Lo que haces es avanzar hasta que se encuentra con un obstáculo, mira si puede moverse a la derecha primero y sino va a la izquierda, girando el timepo necesario para que haga 90º, ese tiempo es 3,207 segundos si gira con velocidad angular de 0.5.
 
 
-Para explorar zonas que no están pintadas lo que hace es mirar los láseres más allá de 2. Los láseres que ven esas zonas calcula la posición y si se encuentran con color de incertidumbre (gris),
-en el caso de que sea una zona inexplorada gira 90º hacia esa dirección, solucionando así que no se quede dando vueltas de forma infinita
+Para explorar zonas que no están pintadas lo que hace es mirar los láseres más allá de 2 en dirección de frente, izquierda y derecha (0º, 90º y 270º). Los láseres que ven esas zonas calcula la posición y si se encuentran con color de incertidumbre (gris),
+en el caso de que sea una zona inexplorada gira 90º hacia esa dirección, solucionando así que no se quede dando vueltas de forma infinita, solucionando ese problema sin tener que añadir mucha carga a la CPU.
+
+
+
+Ejemplos de funcionamiento incuido imágenes en otros mapas:
+
+
+
+<img width="1052" height="717" alt="Screenshot From 2026-12-03 16-33-45" src="https://github.com/user-attachments/assets/7d9cb9b1-f291-4696-9232-a2e831a1addc" />
+
+
+
+
+<img width="1052" height="717" alt="Screenshot From 2026-12-03 16-37-36" src="https://github.com/user-attachments/assets/1684a62e-69d3-4d25-9397-929c52e8a305" />
+
+
+
+
+
+[Screencast From 2026-12-03 16-29-34.webm](https://github.com/user-attachments/assets/ef4f7105-0d7f-4fe0-9ec0-97be8e732843)
+
+
+
+[Screencast From 2026-12-03 16-30-15.webm](https://github.com/user-attachments/assets/da2c433a-a3d4-4711-b17f-7c7b543ad8bc)
+
+
+
+[Uploading Screencast From 2026-12-03 16-30-56.webm…]()
+
+
+<img width="1052" height="717" alt="Screenshot From 2026-12-03 16-51-18" src="https://github.com/user-attachments/assets/e9dd4560-61a7-45f3-96b6-efa303844e3e" />
+
+
+
+
 
 
 
