@@ -66,7 +66,9 @@ Ejemplos de funcionamiento incuido imágenes en otros mapas:
 
 
 
-[Uploading Screencast From 2026-12-03 16-30-56.webm…]()
+[Screencast From 2026-12-03 16-30-56.webm](https://github.com/user-attachments/assets/5afacd17-d0fb-49fa-aecb-ebcaaa9270d2)
+
+
 
 
 <img width="1052" height="717" alt="Screenshot From 2026-12-03 16-51-18" src="https://github.com/user-attachments/assets/e9dd4560-61a7-45f3-96b6-efa303844e3e" />
