@@ -71,6 +71,9 @@ Ejemplos de funcionamiento incuido imágenes en otros mapas:
 
 
 
+
+EN otros mapas se ha porbado y funciona, solo que tarda más, se incluye alguna imagen del proceso de como crea el mapa, si se dejara más tiempo saldría completo:
+
 <img width="1052" height="717" alt="Screenshot From 2026-12-03 16-51-18" src="https://github.com/user-attachments/assets/e9dd4560-61a7-45f3-96b6-efa303844e3e" />
 
 
