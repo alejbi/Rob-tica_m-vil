@@ -26,7 +26,7 @@ Compara las dos y acumula el error. Después e eleva al cuadrado para que dé ig
 
 
 
-Antes de "tirar de la ruleta", lo que se hace es comprobar el peso de todas las partículas y s emira si cumple con un umbral mínimo para saber si óptimo calcular con esa generación; si no se vuelven a crear de forma aleatoria,llamando a la función anteror de crear partículas.
+Antes de "tirar de la ruleta", lo que se hace es comprobar el peso de todas las partículas y se mira si cumple con un umbral mínimo para saber es si óptimo calcular con esa generación; si no se vuelven a crear de forma aleatoria,llamando a la función anteror de crear partículas.
 
 
 
@@ -45,8 +45,9 @@ Un problema que he tenido a lo largo de la práctica es a la hora de mostrar las
 
 
 Ejemplo de funcionamiento:
-Para poder visualizar mejor como se mueven las partículas he utilizado una frecuencia baja de 4 Hz, funciona también dejándolo predeterminado con 50 HZ pero no llega aapreciarse.
+Para poder visualizar mejor como se mueven las partículas he utilizado una frecuencia baja de 4 Hz, funciona también dejándolo predeterminado con 50 HZ pero no llega a apreciarse.
 
+También se ve como crea nuevas generaciones aleatorias si no llegan las partículas al umbral de incertidumbre.
 
 
 [Screencast From 2026-12-15 12-24-16.webm](https://github.com/user-attachments/assets/37495355-a6bc-4445-b3ea-3b64dfd2dc2a)
@@ -55,6 +56,8 @@ Para poder visualizar mejor como se mueven las partículas he utilizado una frec
 
 
 Video donde se ve como no lo encuentra al principio pero luego logra ubicarse:
+
+Como es un método probabilístico no siempre a la primera se ubica, pero con el tiempo logra ubicarse
 
 
 [Screencast From 2026-12-15 12-23-23.webm](https://github.com/user-attachments/assets/14d0cefb-f8a3-4d44-9edb-2c4907d4d3d1)
