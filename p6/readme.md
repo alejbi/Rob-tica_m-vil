@@ -49,4 +49,21 @@ Para poder visualizar mejor como se mueven las partículas he utilizado una frec
 
 
 
+[Screencast From 2026-12-15 12-24-16.webm](https://github.com/user-attachments/assets/37495355-a6bc-4445-b3ea-3b64dfd2dc2a)
 
+
+
+
+Video donde se ve como no lo encuentra al principio pero luego logra ubicarse:
+
+
+[Screencast From 2026-12-15 12-23-23.webm](https://github.com/user-attachments/assets/14d0cefb-f8a3-4d44-9edb-2c4907d4d3d1)
+
+
+
+
+Video a 50 Hz para demostrar que funciona:
+
+
+
+[Screencast From 2026-12-15 12-24-55.webm](https://github.com/user-attachments/assets/db051689-54ed-4a5a-86c8-cdee3c08533d)
