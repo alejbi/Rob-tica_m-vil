@@ -70,3 +70,14 @@ Video a 50 Hz para demostrar que funciona:
 
 
 [Screencast From 2026-12-15 12-24-55.webm](https://github.com/user-attachments/assets/db051689-54ed-4a5a-86c8-cdee3c08533d)
+
+
+
+
+
+También se ha probado a secuestrar el robot, haciendo que después de ubicarse y moverlo recalcule su nueva posición, en el video se muestra como se mueve y se recupera con el paso del tiempo.
+
+
+
+[Screencast From 2026-12-17 11-35-20.webm](https://github.com/user-attachments/assets/ec6fc42e-aa9b-4850-a350-04f7fa07e4b8)
+
